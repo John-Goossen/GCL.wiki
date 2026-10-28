@@ -14,5 +14,5 @@ linuxmint.seed will provide answers during the install, so the teacher does not 
 After the install Log in to the girlboss account and post-install.sh will start running.  
 This script configures the wireless network, prompts to change the hostname of the computer, turns off the welcome screen for new accounts, and creates the student account.
 
-Finlly it creates a crontab job that retrieves an ansible playbook from GitHub. This job runs at boot and every 30 minutes thereafter. **<-TODO**
+Finally, it creates a crontab job that retrieves an ansible playbook from GitHub. This job runs at boot and every 30 minutes thereafter. **<-TODO**
 
