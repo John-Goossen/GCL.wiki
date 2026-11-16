@@ -13,3 +13,10 @@ https://learn.microsoft.com/en-us/windows/package-manager/configuration/create-v
 
 PowerShell modules and Desired State Configuration (DSC) Resources:
 https://github.com/powershell/psdesiredstateconfiguration
+
+Software to Install:  
+Google Drive  
+Firefox  
+Chrome  
+VSCodium  
+
